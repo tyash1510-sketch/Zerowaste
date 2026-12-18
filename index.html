@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZeroWaste: Innovating for a Sustainable Development</title>
+  <!-- The CSS file controls how the page looks -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ========== HEADER AND NAVIGATION ========== -->
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#home">ZeroWaste</a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" class="nav" aria-label="Main">
+        <a href="#types">Types of waste</a>
+        <a href="#segregation">Segregation</a>
+        <a href="#three-r">3R</a>
+        <a href="#effects">Effects</a>
+        <a href="#faq">FAQs</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ========== HOME (HERO) ========== -->
+    <section id="home" class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Know where your waste goes.</h1>
+          <p class="lead">Every day we throw things away. When waste is mixed or dumped carelessly, it pollutes our land and water. When it is sorted at home, much of it can be reused, recycled or composted.</p>
+          <p>This page explains the types of waste, how to separate them, and small habits that reduce waste.</p>
+        </div>
+
+        <!-- Interactive item sorter (the code is in script.js) -->
+        <div class="sorter">
+          <h2>Pick an item. Which bin?</h2>
+          <div class="items" id="items"></div>
+          <div class="result" id="result" aria-live="polite">
+            <p class="result-hint">Choose an item above to see where it goes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TYPES OF WASTE ========== -->
+    <section id="types" class="section">
+      <div class="wrap">
+        <h2>Types of waste</h2>
+        <p class="intro">Waste is not all the same. Knowing the type tells you how to handle it.</p>
+
+        <div class="type-list">
+          <div class="type-row">
+            <span class="chip wet">Wet</span>
+            <h3>Biodegradable</h3>
+            <p>Food scraps, vegetable peels, tea leaves, garden leaves. It rots naturally and can be made into compost.</p>
+          </div>
+          <div class="type-row">
+            <span class="chip dry">Dry</span>
+            <h3>Recyclable</h3>
+            <p>Clean paper, cardboard, glass bottles, metal cans and many plastics. These can be made into new products.</p>
+          </div>
+          <div class="type-row">
+            <span class="chip dry">Dry</span>
+            <h3>Non-recyclable</h3>
+            <p>Dirty or mixed packaging, chip packets, used tissues, broken ceramics. These are hard to recycle, so use less of them.</p>
+          </div>
+          <div class="type-row">
+            <span class="chip special">Special</span>
+            <h3>Hazardous</h3>
+            <p>Batteries, paint, chemical containers, tube lights, expired medicines. They can poison soil and water.</p>
+          </div>
+          <div class="type-row">
+            <span class="chip special">Special</span>
+            <h3>Electronic (e-waste)</h3>
+            <p>Old phones, chargers, earphones, laptops. They contain useful metals and harmful substances.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SEGREGATION ========== -->
+    <section id="segregation" class="section tinted">
+      <div class="wrap">
+        <h2>Waste segregation</h2>
+        <p class="intro">Segregation means separating waste at the place where it is created. Use three containers at home, college or office.</p>
+
+        <div class="bins">
+          <article class="bin">
+            <h3 class="bin-head wet">Wet waste</h3>
+            <p>Food scraps, peels, tea leaves, garden leaves.</p>
+            <p class="small">Drain extra water. Can be composted.</p>
+          </article>
+          <article class="bin">
+            <h3 class="bin-head dry">Dry waste</h3>
+            <p>Paper, cardboard, plastic, glass, metal.</p>
+            <p class="small">Rinse food containers and keep paper dry.</p>
+          </article>
+          <article class="bin">
+            <h3 class="bin-head special">Special waste</h3>
+            <p>Batteries, bulbs, paint, medicines, e-waste.</p>
+            <p class="small">Never mix with normal waste. Give it to a collection point. Wrap used sanitary items in paper and keep them separate.</p>
+          </article>
+        </div>
+
+        <p class="note">Bin colours and rules differ from city to city. Always follow the instructions of your local authority.</p>
+      </div>
+    </section>
+
+    <!-- ========== 3R ========== -->
+    <section id="three-r" class="section">
+      <div class="wrap">
+        <h2>The 3R approach</h2>
+        <p class="intro">The best waste is the waste that is never created. Follow the three Rs in this order.</p>
+
+        <div class="r-grid">
+          <div class="r-col">
+            <p class="r-word">Reduce</p>
+            <ul>
+              <li>Carry a cloth bag and a water bottle.</li>
+              <li>Say no to extra packaging and single-use items.</li>
+              <li>Buy only what you need.</li>
+            </ul>
+          </div>
+          <div class="r-col">
+            <p class="r-word">Reuse</p>
+            <ul>
+              <li>Use jars and boxes as storage containers.</li>
+              <li>Use the blank pages of old notebooks for rough work.</li>
+              <li>Repair things before replacing them.</li>
+            </ul>
+          </div>
+          <div class="r-col">
+            <p class="r-word">Recycle</p>
+            <ul>
+              <li>Rinse and dry plastic, metal and glass items.</li>
+              <li>Keep paper clean and dry.</li>
+              <li>Give e-waste to authorised collectors.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EFFECTS OF IMPROPER DISPOSAL ========== -->
+    <section id="effects" class="section tinted">
+      <div class="wrap">
+        <h2>What happens when waste is disposed of badly</h2>
+        <div class="effects">
+          <div>
+            <h3>Pollution of land and water</h3>
+            <p>Dumped waste leaks harmful substances into soil, rivers and groundwater.</p>
+          </div>
+          <div>
+            <h3>Blocked drains</h3>
+            <p>Plastic and other waste choke drains and can cause flooding in the rainy season.</p>
+          </div>
+          <div>
+            <h3>Harm to living things</h3>
+            <p>Animals and birds eat plastic and get sick. Natural ecosystems are damaged.</p>
+          </div>
+          <div>
+            <h3>Dirty air from burning</h3>
+            <p>Burning waste releases smoke and toxic gases that are bad for our health.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HABIT CHECKLIST ========== -->
+    <section id="habits" class="section">
+      <div class="wrap narrow">
+        <h2>Your habit checklist</h2>
+        <p class="intro">Tick the habits you already follow.</p>
+        <form class="habits" id="habits-form" onsubmit="return false">
+          <label><input type="checkbox"> I carry a cloth bag or reusable bottle.</label>
+          <label><input type="checkbox"> I keep wet and dry waste separate.</label>
+          <label><input type="checkbox"> I reuse paper, jars or bags.</label>
+          <label><input type="checkbox"> I keep batteries and e-waste out of the normal bin.</label>
+          <label><input type="checkbox"> I never burn waste.</label>
+        </form>
+        <p class="habit-score" id="habitScore" aria-live="polite">0 of 5 habits ticked.</p>
+      </div>
+    </section>
+
+    <!-- ========== FAQs ========== -->
+    <section id="faq" class="section tinted">
+      <div class="wrap narrow">
+        <h2>Frequently asked questions</h2>
+
+        <details>
+          <summary>Do I need to wash plastic and glass before recycling?</summary>
+          <p>A quick rinse is enough. Food left inside can spoil other recyclables.</p>
+        </details>
+        <details>
+          <summary>Can I recycle a greasy pizza box?</summary>
+          <p>The greasy part cannot be recycled. Tear off the clean part for the paper bin and put the greasy part in the wet or dry waste bin as your local rules say.</p>
+        </details>
+        <details>
+          <summary>Where should I throw used batteries?</summary>
+          <p>Not in the normal bin. They are hazardous waste. Take them to a battery or e-waste collection point.</p>
+        </details>
+        <details>
+          <summary>What is composting?</summary>
+          <p>Composting lets food and garden waste rot in a controlled way. The result is compost, a natural plant fertiliser.</p>
+        </details>
+        <details>
+          <summary>What does zero waste mean?</summary>
+          <p>It means preventing waste wherever possible and keeping materials in use for as long as possible, instead of simply using and throwing them away.</p>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>ZeroWaste: Innovating for a Sustainable Development</strong></p>
+      <p class="small">This page is for awareness. Waste rules and bin colours vary by city, so follow your local authority.</p>
+    </div>
+  </footer>
+
+  <!-- The JavaScript file adds the interactive parts -->
+  <script src="script.js"></script>
+</body>
+</html>

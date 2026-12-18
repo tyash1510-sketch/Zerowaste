@@ -1,0 +1,146 @@
+/* ===== 1. COLOURS AND BASIC SETTINGS ===== */
+:root {
+  --ink: #17302a;        /* main text */
+  --muted: #4b6158;      /* softer text */
+  --paper: #f3f8f4;      /* light green background */
+  --line: #d3e2d8;       /* thin borders */
+  --brand: #1f4d36;      /* dark green */
+  --wet: #2e7d4f;        /* wet waste bin */
+  --dry: #2a63b0;        /* dry waste bin */
+  --special: #b8412f;    /* special waste bin */
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--ink);
+  background: #ffffff;
+}
+
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; line-height: 1.2; margin: 0 0 0.6rem; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); color: var(--brand); }
+h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); color: var(--brand); }
+h3 { font-size: 1.2rem; }
+p  { margin: 0 0 0.9rem; max-width: 68ch; }
+
+.wrap   { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+.narrow { max-width: 760px; }
+.small  { font-size: 0.92rem; color: var(--muted); }
+
+/* Keyboard focus is always visible */
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible {
+  outline: 3px solid #0b5fff;
+  outline-offset: 2px;
+}
+
+.skip { position: absolute; left: -999px; top: 0; background: #fff; padding: 8px 12px; z-index: 20; }
+.skip:focus { left: 8px; top: 8px; }
+
+/* ===== 2. HEADER AND NAVIGATION ===== */
+.site-header { position: sticky; top: 0; z-index: 10; background: #fff; border-bottom: 1px solid var(--line); }
+.bar { display: flex; align-items: center; justify-content: space-between; min-height: 60px; }
+.brand { font-family: Georgia, serif; font-size: 1.4rem; font-weight: bold; color: var(--brand); text-decoration: none; }
+.nav { display: flex; gap: 22px; }
+.nav a { color: var(--ink); text-decoration: none; padding: 6px 2px; }
+.nav a:hover { text-decoration: underline; }
+.menu-btn { display: none; font: inherit; background: var(--brand); color: #fff; border: 0; border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+
+/* ===== 3. HERO AND ITEM SORTER ===== */
+.hero { background: var(--paper); padding: 56px 0; }
+.hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+.lead { font-size: 1.2rem; }
+
+.sorter { background: #fff; border: 2px solid var(--brand); border-radius: 12px; padding: 22px; }
+.sorter h2 { font-size: 1.35rem; }
+.items { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.item-btn {
+  font: inherit; font-size: 0.95rem; cursor: pointer;
+  background: #fff; color: var(--ink);
+  border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px;
+}
+.item-btn:hover { border-color: var(--brand); }
+.item-btn.active { background: var(--brand); color: #fff; border-color: var(--brand); }
+
+.result { border-radius: 8px; padding: 16px; background: var(--paper); min-height: 120px; }
+.result-hint { color: var(--muted); margin: 0; }
+.result.wet     { background: var(--wet);     color: #fff; }
+.result.dry     { background: var(--dry);     color: #fff; }
+.result.special { background: var(--special); color: #fff; }
+.result h3 { margin-bottom: 0.3rem; }
+.result p  { margin: 0 0 0.4rem; }
+
+/* ===== 4. GENERAL SECTIONS ===== */
+.section { padding: 64px 0; }
+.tinted  { background: var(--paper); }
+.intro   { font-size: 1.1rem; color: var(--muted); margin-bottom: 1.8rem; }
+
+/* Types of waste */
+.type-list { border-top: 1px solid var(--line); }
+.type-row {
+  display: grid; grid-template-columns: 90px 190px 1fr; gap: 16px; align-items: baseline;
+  padding: 16px 0; border-bottom: 1px solid var(--line);
+}
+.type-row h3, .type-row p { margin: 0; }
+.chip { display: inline-block; text-align: center; color: #fff; font-size: 0.9rem; border-radius: 999px; padding: 2px 12px; }
+.chip.wet { background: var(--wet); }
+.chip.dry { background: var(--dry); }
+.chip.special { background: var(--special); }
+
+/* Segregation bins */
+.bins { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.bin { background: #fff; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.bin p { padding: 0 18px; }
+.bin p:last-child { padding-bottom: 18px; }
+.bin-head { color: #fff; margin: 0 0 14px; padding: 14px 18px; font-size: 1.25rem; }
+.bin-head.wet { background: var(--wet); }
+.bin-head.dry { background: var(--dry); }
+.bin-head.special { background: var(--special); }
+.note { margin-top: 20px; font-style: italic; color: var(--muted); }
+
+/* 3R */
+.r-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.r-word { font-family: Georgia, serif; font-size: 2.2rem; color: var(--brand); margin: 0 0 8px; }
+.r-col ul { margin: 0; padding-left: 20px; }
+.r-col li { margin-bottom: 8px; }
+
+/* Effects */
+.effects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px 40px; margin-top: 20px; }
+.effects p { margin: 0; }
+
+/* Habit checklist */
+.habits { display: grid; gap: 10px; }
+.habits label { display: flex; gap: 12px; align-items: center; padding: 12px 14px; border: 1px solid var(--line); border-radius: 8px; cursor: pointer; }
+.habits input { width: 20px; height: 20px; accent-color: var(--wet); }
+.habit-score { margin-top: 16px; font-weight: bold; color: var(--brand); }
+
+/* FAQ */
+details { background: #fff; border: 1px solid var(--line); border-radius: 8px; margin-bottom: 10px; padding: 0 16px; }
+summary { cursor: pointer; padding: 14px 0; font-weight: bold; }
+details p { padding-bottom: 6px; }
+
+/* ===== 5. FOOTER ===== */
+.site-footer { background: var(--brand); color: #fff; padding: 32px 0; }
+.site-footer p { margin: 0 0 6px; }
+.site-footer .small { color: #cfe3d6; }
+
+/* ===== 6. MOBILE AND TABLET ===== */
+@media (max-width: 820px) {
+  .hero-grid, .bins, .r-grid, .effects { grid-template-columns: 1fr; }
+  .type-row { grid-template-columns: 1fr; gap: 6px; }
+  .type-row .chip { justify-self: start; }
+
+  .menu-btn { display: block; }
+  .nav { display: none; position: absolute; top: 60px; left: 0; right: 0; flex-direction: column; gap: 0; background: #fff; border-bottom: 1px solid var(--line); padding: 8px 20px; }
+  .nav.open { display: flex; }
+  .nav a { padding: 12px 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
